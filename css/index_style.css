@@ -1,0 +1,315 @@
+/* ==========================================================
+   EldenCodex - Homepage Stylesheet (css/index_style.css)
+   Colors:
+     Void Navy:       #1F234F
+     Royal Indigo:    #292F69
+     Elden Gold:      #F6C453
+     Weathered Stone: #C9C1B1
+   ========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@700&family=Marcellus&display=swap');
+
+/* --- Reset & Base Variables --- */
+:root {
+    --color-void: #1F234F;
+    --color-royal: #292F69;
+    --color-gold: #F6C453;
+    --color-stone: #C9C1B1;
+    --glass-bg: rgba(31, 35, 79, 0.68);
+    --card-bg: rgba(41, 47, 105, 0.62);
+    --gold-glow: 0 0 16px rgba(246, 196, 83, 0.35);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Thematic Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #12142e;
+}
+::-webkit-scrollbar-thumb {
+    background: #292F69;
+    border: 1px solid #F6C453;
+    border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #F6C453;
+}
+
+/* --- Body with Fixed & Dimmed Background --- */
+body {
+    font-family: 'Marcellus', 'Cinzel', serif;
+    color: var(--color-stone);
+    min-height: 100vh;
+    line-height: 1.75;
+    background-color: var(--color-void);
+    
+    /* Relative path up from css/ into assets/ */
+    background-image: 
+        linear-gradient(rgba(14, 16, 36, 0.82), rgba(22, 25, 56, 0.88)),
+        url('../assets/panel_new.png'),
+        url('../panel_new.png'),
+        url('../assets/panel new .png');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* --- Sticky Top Header & Navigation --- */
+header, nav {
+    background: rgba(22, 25, 56, 0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+body > header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 3.5rem;
+    border-bottom: 1px solid var(--color-gold);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6), var(--gold-glow);
+}
+
+header h1 {
+    font-family: 'Cinzel Decorative', 'Cinzel', serif;
+    font-size: 1.9rem;
+    color: var(--color-gold);
+    letter-spacing: 3px;
+    text-shadow: 0 0 14px rgba(246, 196, 83, 0.5);
+}
+
+header p {
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    color: var(--color-stone);
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-left: 2rem;
+    opacity: 0.85;
+}
+
+body > nav {
+    position: sticky;
+    top: 4.85rem;
+    z-index: 999;
+    padding: 0.75rem 3.5rem;
+    border-bottom: 1px solid rgba(246, 196, 83, 0.35);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+}
+
+nav ul li a {
+    font-family: 'Cinzel', serif;
+    color: var(--color-stone);
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 0.45rem 1rem;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--color-gold);
+    border: 1px solid var(--color-gold);
+    background: rgba(246, 196, 83, 0.12);
+    box-shadow: var(--gold-glow);
+    border-radius: 2px;
+}
+
+/* --- Main Content Container --- */
+main {
+    max-width: 1240px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.8rem;
+}
+
+/* --- Glassmorphic Section Panels --- */
+section {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--color-gold);
+    border-radius: 4px;
+    padding: 2.4rem;
+    box-shadow: 0 10px 36px rgba(0, 0, 0, 0.55), inset 0 0 20px rgba(41, 47, 105, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    box-shadow: 0 12px 42px rgba(0, 0, 0, 0.7), 0 0 22px rgba(246, 196, 83, 0.3);
+}
+
+section h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    color: var(--color-gold);
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid rgba(246, 196, 83, 0.4);
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+section p {
+    font-size: 1.05rem;
+    color: var(--color-stone);
+    margin-bottom: 1.6rem;
+    line-height: 1.8;
+}
+
+/* Standalone Feature Images (Map & Starter Guide) */
+section > img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 3px;
+    border: 1px solid rgba(246, 196, 83, 0.6);
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.65);
+    margin: 1.2rem auto;
+    transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+section > img:hover {
+    border-color: var(--color-gold);
+    transform: scale(1.015);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.8), var(--gold-glow);
+}
+
+/* --- 3-Card Grid for Bosses & Armory --- */
+section ul,
+section:has(> li) {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.8rem;
+    margin: 1.8rem 0;
+    list-style: none;
+}
+
+/* Card Presentation */
+section ul li,
+section > li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: var(--card-bg);
+    border: 1px solid rgba(246, 196, 83, 0.45);
+    border-radius: 4px;
+    padding: 1.3rem;
+    color: var(--color-gold);
+    font-family: 'Cinzel', serif;
+    font-size: 0.95rem;
+    letter-spacing: 1.2px;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+section ul li:hover,
+section > li:hover {
+    background: rgba(41, 47, 105, 0.85);
+    border-color: var(--color-gold);
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6), var(--gold-glow);
+}
+
+section ul li img,
+section > li img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 2px;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(201, 193, 177, 0.3);
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+section ul li:hover img,
+section > li:hover img {
+    transform: scale(1.04);
+    border-color: var(--color-gold);
+}
+
+/* --- "View More" Anchor Styling --- */
+section a[href] {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    color: var(--color-gold);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    padding: 0.65rem 1.6rem;
+    border: 1px solid var(--color-gold);
+    background: rgba(246, 196, 83, 0.08);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+
+section a[href]:hover {
+    background: var(--color-gold);
+    color: var(--color-void);
+    box-shadow: 0 0 20px rgba(246, 196, 83, 0.65);
+    transform: translateY(-2px);
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 900px) {
+    body > header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 1.5rem;
+    }
+
+    header p {
+        margin-left: 0;
+        margin-top: 0.3rem;
+    }
+
+    body > nav {
+        top: 6.2rem;
+        padding: 0.6rem 1.5rem;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 1.2rem;
+    }
+
+    section ul,
+    section:has(> li) {
+        grid-template-columns: 1fr;
+    }
+
+    section ul li img,
+    section > li img {
+        height: 230px;
+    }
+}
