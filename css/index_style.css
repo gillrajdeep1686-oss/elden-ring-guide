@@ -1,15 +1,5 @@
-/* ==========================================================
-   EldenCodex - Homepage Stylesheet (css/index_style.css)
-   Colors:
-     Void Navy:       #1F234F
-     Royal Indigo:    #292F69
-     Elden Gold:      #F6C453
-     Weathered Stone: #C9C1B1
-   ========================================================== */
-
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cinzel+Decorative:wght@700&family=Marcellus&display=swap');
 
-/* --- Reset & Global --- */
 * {
     margin: 0;
     padding: 0;
@@ -20,12 +10,11 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Custom Scrollbar */
 ::-webkit-scrollbar {
     width: 8px;
 }
 ::-webkit-scrollbar-track {
-    background: #111328;
+    background: #171A3B;
 }
 ::-webkit-scrollbar-thumb {
     background: #292F69;
@@ -40,11 +29,9 @@ body {
     color: #C9C1B1;
     min-height: 100vh;
     line-height: 1.7;
-    background-color: #1F234F;
-
-    /* Fixed dimmed celestial background */
+    background-color: #171A3B;
     background-image: 
-        linear-gradient(rgba(18, 20, 44, 0.75), rgba(28, 32, 72, 0.80)),
+        linear-gradient(rgba(23, 26, 59, 0.75), rgba(23, 26, 59, 0.82)),
         url('../assets/panel new .png'),
         url('../assets/panel_new.png'),
         url('../panel new .png'),
@@ -55,9 +42,8 @@ body {
     background-size: cover;
 }
 
-/* --- Sticky Top Header & Nav --- */
 header, nav {
-    background: rgba(22, 25, 56, 0.85);
+    background: rgba(23, 26, 59, 0.88);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
 }
@@ -100,7 +86,6 @@ header p {
     text-shadow: 0 0 6px rgba(201, 193, 177, 0.3);
 }
 
-/* Enlarged Golden Elden Ring Logo on Far Right */
 header .header_logo,
 header > img {
     height: 82px;
@@ -152,7 +137,6 @@ nav ul li a:hover {
     text-shadow: 0 0 8px rgba(246, 196, 83, 0.6);
 }
 
-/* --- Content Wrapper --- */
 main {
     max-width: 1200px;
     margin: 2.8rem auto;
@@ -162,9 +146,8 @@ main {
     gap: 2.5rem;
 }
 
-/* --- Transparent Glass Panels --- */
 section {
-    background: rgba(31, 35, 79, 0.35);
+    background: rgba(23, 26, 59, 0.45);
     backdrop-filter: blur(2.5px);
     -webkit-backdrop-filter: blur(2.5px);
     border: 1px solid #F6C453;
@@ -197,7 +180,6 @@ section p {
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
 }
 
-/* --- Side-by-Side Map Card --- */
 main > section:nth-of-type(2),
 .map_card {
     display: grid;
@@ -243,7 +225,6 @@ main > section:nth-of-type(2) > img,
     justify-self: end;
 }
 
-/* --- Starter Guide Banner Card --- */
 main > section:nth-of-type(5) > img,
 .starter_card img {
     display: block;
@@ -256,11 +237,6 @@ main > section:nth-of-type(5) > img,
     margin: 0.8rem auto 1.2rem auto;
 }
 
-/* ==========================================================
-   SIDE-BY-SIDE 3-CARD GRID (Boss Index & Armory)
-   ========================================================== */
-
-/* 1. If wrapped in <ul> or <ul type="none"> */
 .card_grid,
 section ul[type="none"],
 section ul {
@@ -272,7 +248,6 @@ section ul {
     width: 100% !important;
 }
 
-/* 2. If Armory has direct <li> children inside <section> */
 section:has(> li) {
     display: flex !important;
     flex-direction: row !important;
@@ -293,7 +268,6 @@ section:has(> li) > li {
     margin-bottom: 1.2rem !important;
 }
 
-/* Common Side-by-Side Card Styling */
 .grid_item,
 section ul li,
 section > li {
@@ -340,7 +314,6 @@ section > li:hover img {
     border-color: #F6C453 !important;
 }
 
-/* --- Compact "View More" Buttons (Uniform Across All Cards) --- */
 .btn_more,
 section a[href] {
     display: inline-block !important;
@@ -365,16 +338,16 @@ section a[href] {
 .btn_more:hover,
 section a[href]:hover {
     background: #F6C453;
-    color: #1F234F;
+    color: #171A3B;
     box-shadow: 0 0 16px rgba(246, 196, 83, 0.55);
 }
 
-/* --- Footer --- */
 .site_footer {
-    background: rgba(18, 20, 44, 0.92);
+    background: #171A3B;
     border-top: 1px solid #F6C453;
-    padding: 2.5rem 2rem 1.5rem 2rem;
-    margin-top: 4rem;
+    box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.7);
+    padding: 3rem 2rem 2rem 2rem;
+    margin-top: 4.5rem;
 }
 
 .footer_content {
@@ -383,54 +356,69 @@ section a[href]:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-bottom: 1.5rem;
-    border-bottom: 1px solid rgba(246, 196, 83, 0.25);
+    padding-bottom: 1.8rem;
 }
 
 .footer_brand h3 {
     font-family: 'Cinzel Decorative', 'Cinzel', serif;
     color: #F6C453;
-    font-size: 1.3rem;
+    font-size: 1.4rem;
     letter-spacing: 2px;
-    margin-bottom: 0.25rem;
+    margin-bottom: 0.35rem;
+    text-shadow: 0 0 10px rgba(246, 196, 83, 0.4);
 }
 
 .footer_brand p {
     font-size: 0.88rem;
     color: #C9C1B1;
     font-style: italic;
-    opacity: 0.85;
+    opacity: 0.9;
 }
 
 .footer_links {
     list-style: none;
     display: flex;
-    gap: 1.6rem;
+    gap: 1.8rem;
 }
 
 .footer_links li a {
     font-family: 'Cinzel', serif;
-    color: #C9C1B1;
+    color: #F6C453;
     text-decoration: none;
-    font-size: 0.85rem;
-    letter-spacing: 1.5px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 1.8px;
     text-transform: uppercase;
-    transition: color 0.2s ease;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid transparent;
+    text-shadow: 0 0 8px rgba(246, 196, 83, 0.4);
+    transition: all 0.25s ease;
 }
 
 .footer_links li a:hover {
-    color: #F6C453;
+    color: #FFF0BA;
+    border-bottom: 1px solid #F6C453;
+    text-shadow: 0 0 14px rgba(246, 196, 83, 0.85);
+    transform: translateY(-2px);
+}
+
+.footer_divider {
+    max-width: 1200px;
+    height: 1px;
+    margin: 0 auto 1.5rem auto;
+    background: linear-gradient(90deg, transparent 0%, rgba(246, 196, 83, 0.6) 50%, transparent 100%);
 }
 
 .footer_copy {
     max-width: 1200px;
-    margin: 1.2rem auto 0 auto;
+    margin: 0 auto;
     text-align: center;
-    font-size: 0.8rem;
-    color: rgba(201, 193, 177, 0.6);
+    font-size: 0.82rem;
+    color: #C9C1B1;
+    opacity: 0.75;
+    letter-spacing: 0.5px;
 }
 
-/* --- Responsive Adjustments --- */
 @media (max-width: 880px) {
     body > header {
         padding: 0.8rem 1.5rem;
@@ -452,7 +440,6 @@ section a[href]:hover {
         flex-wrap: wrap;
     }
 
-    /* Stack Map Card on small screens */
     main > section:nth-of-type(2),
     .map_card {
         grid-template-columns: 1fr;
@@ -471,7 +458,6 @@ section a[href]:hover {
         margin: 0;
     }
 
-    /* Collapse to 1-column on mobile phones */
     .card_grid,
     section ul[type="none"],
     section ul,
