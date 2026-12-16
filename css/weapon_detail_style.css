@@ -1,0 +1,332 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cinzel+Decorative:wght@700&family=Marcellus&display=swap");
+
+:root {
+    --header-h: 52px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #171A3B;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #292F69;
+    border: 1px solid #F6C453;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #F6C453;
+}
+
+body {
+    font-family: "Marcellus", serif;
+    color: #C9C1B1;
+    min-height: 100vh;
+    line-height: 1.7;
+    background-color: #171A3B;
+    background-image: 
+        linear-gradient(rgba(23, 26, 59, 0.75), rgba(23, 26, 59, 0.82)),
+        url("../assets/panel%20new%20.png"),
+        url("../assets/panel_new.png"),
+        url("../panel%20new%20.png"),
+        url("../panel_new.png");
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header, nav {
+    background: rgba(23, 26, 59, 0.92);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+body > header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    min-height: var(--header-h);
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: 
+        "title . logo"
+        "subtitle . logo";
+    align-items: center;
+    padding: 0.35rem 3.5rem;
+    border-bottom: 1px solid #F6C453;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+    grid-area: title;
+    font-family: "Cinzel Decorative", "Cinzel", serif;
+    font-size: 1.5rem;
+    color: #F6C453;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    text-align: left;
+    justify-self: start;
+    margin: 0;
+    text-shadow: 0 0 10px rgba(246, 196, 83, 0.45);
+}
+
+header p {
+    grid-area: subtitle;
+    font-family: "Cinzel", serif;
+    font-size: 0.74rem;
+    color: #C9C1B1;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    text-align: left;
+    justify-self: start;
+    margin: 0.15rem 0 0 0;
+    opacity: 0.85;
+}
+
+header .header_logo,
+header > img {
+    grid-area: logo;
+    height: 42px;
+    width: auto;
+    object-fit: contain;
+    justify-self: end;
+    filter: drop-shadow(0 0 8px rgba(246, 196, 83, 0.55));
+    transition: transform 0.25s ease;
+    cursor: pointer;
+}
+
+header .header_logo:hover,
+header > img:hover {
+    transform: scale(1.08);
+}
+
+body > nav {
+    position: sticky;
+    top: var(--header-h);
+    z-index: 999;
+    padding: 0.45rem 3.5rem;
+    border-bottom: 1px solid rgba(246, 196, 83, 0.35);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.8rem;
+}
+
+nav ul li a {
+    font-family: "Cinzel", serif;
+    color: #C9C1B1;
+    text-decoration: none;
+    font-size: 0.88rem;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 0.25rem 0.6rem;
+    border: 1px solid transparent;
+    transition: all 0.25s ease;
+}
+
+nav ul li a:hover {
+    color: #F6C453;
+    border: 1px solid #F6C453;
+    background: rgba(246, 196, 83, 0.12);
+    text-shadow: 0 0 8px rgba(246, 196, 83, 0.6);
+}
+
+main {
+    max-width: 1200px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+section {
+    background: rgba(23, 26, 59, 0.45);
+    backdrop-filter: blur(2.5px);
+    -webkit-backdrop-filter: blur(2.5px);
+    border: 1px solid #F6C453;
+    border-radius: 3px;
+    padding: 2.4rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+    position: relative;
+    transition: box-shadow 0.3s ease;
+}
+
+section:hover {
+    box-shadow: 0 10px 36px rgba(0, 0, 0, 0.65), 0 0 16px rgba(246, 196, 83, 0.22);
+}
+
+section h2 {
+    font-family: "Cinzel", serif;
+    font-size: 1.85rem;
+    color: #F6C453;
+    letter-spacing: 2px;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid rgba(246, 196, 83, 0.35);
+    text-shadow: 0 0 12px rgba(246, 196, 83, 0.4), 0 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+section h3 {
+    font-family: "Cinzel", serif;
+    font-size: 1.15rem;
+    color: #F6C453;
+    letter-spacing: 1.5px;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 8px rgba(246, 196, 83, 0.3);
+}
+
+section p {
+    font-size: 1.02rem;
+    color: #C9C1B1;
+    margin-bottom: 1.2rem;
+    line-height: 1.8;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1.5rem auto;
+    width: 100%;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: 280px;
+    object-fit: contain;
+    background: rgba(18, 20, 44, 0.5);
+    border: 1px solid #F6C453;
+    border-radius: 3px;
+    padding: 1rem;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.7), 0 0 14px rgba(246, 196, 83, 0.2);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+figure img:hover {
+    transform: scale(1.02);
+    border-color: #FFF0BA;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.8), 0 0 18px rgba(246, 196, 83, 0.35);
+}
+
+figcaption {
+    margin-top: 0.85rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #C9C1B1;
+}
+
+figcaption a {
+    display: inline-block;
+    font-family: "Cinzel", serif;
+    color: #F6C453;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 1.6px;
+    padding: 0.4rem 1.1rem;
+    border: 1px solid #F6C453;
+    background: rgba(246, 196, 83, 0.08);
+    border-radius: 2px;
+    transition: all 0.25s ease;
+}
+
+figcaption a:hover {
+    background: #F6C453;
+    color: #171A3B;
+    box-shadow: 0 0 14px rgba(246, 196, 83, 0.6);
+    transform: translateY(-2px);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.4rem 0 1.8rem 0;
+    background: rgba(23, 26, 59, 0.55);
+    border: 1px solid rgba(246, 196, 83, 0.45);
+    border-radius: 3px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+}
+
+thead {
+    background: rgba(41, 47, 105, 0.85);
+    border-bottom: 2px solid #F6C453;
+}
+
+th {
+    font-family: "Cinzel", serif;
+    font-size: 0.88rem;
+    color: #F6C453;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    padding: 0.85rem 1rem;
+    text-align: left;
+    border: 1px solid rgba(246, 196, 83, 0.3);
+}
+
+td {
+    font-size: 0.95rem;
+    color: #C9C1B1;
+    padding: 0.8rem 1rem;
+    border: 1px solid rgba(246, 196, 83, 0.2);
+    vertical-align: middle;
+}
+
+tbody tr:hover {
+    background: rgba(41, 47, 105, 0.35);
+}
+
+@media (max-width: 800px) {
+    body > header {
+        padding: 0.4rem 1.5rem;
+    }
+
+    body > nav {
+        padding: 0.4rem 1.5rem;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 1.2rem;
+        flex-wrap: wrap;
+    }
+
+    section {
+        padding: 1.6rem 1.2rem;
+    }
+
+    figure img {
+        height: 220px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
