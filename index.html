@@ -3,76 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
     <title>EldenCodex</title>
     <link rel="icon" type="image/png" href="assets/logo-gold.png">
     <link rel="stylesheet" href="./css/index_style.css">
-
 </head>
 <body>
-    <header>
-        <h1>Elden-Codex</h1>
-        <p>Rise. Tarnished</p>
-        <img src="assets/logo-gold.png" alt="Elden-Codex Logo" class="header_logo">
-    </header>
-    <nav>
-        <ul type="none">
 
+    <header class="site_header">
+        <div class="header_title_group">
+            <h1>Elden-Codex</h1>
+            <p>Rise. Tarnished</p>
+        </div>
+        <img src="assets/logo-gold.png" alt="Elden-Codex Golden Crest" class="header_logo">
+    </header>
+
+    <nav class="site_nav">
+        <ul class="nav_list">
+            <li><a href="index.html">Home</a></li>
             <li><a href="map-guide.html">Map Guide</a></li>
             <li><a href="bosses.html">Boss Index</a></li>
+            <li><a href="armory.html">The Armory</a></li>
+            <li><a href="starter-guide.html">Starter Guide</a></li>
         </ul>
     </nav>
-    <main>
-        <section id="about">
-            <h2 id="about_heading">
-                About Elden-Codex
-            </h2>
+
+    <main class="main_container">
+
+        <section id="about" class="panel about_card">
+            <h2 id="about_heading">About Elden-Codex</h2>
             <p id="about_para">
-               Elden-Codex is a wiki/guide for the popular game called Elden Ring by Fromsoftware. It is a field manual built for new players 
-               navigating the Lands Between. Designed to strip away the clutter of traditional wikis, it puts boss weaknesses, hidden armaments,
-                and clear progression routes into a fast, distraction-free layout you can check mid-run without losing focus. 
-                Built for players who need quick answers without digging through endless walls of text.
+               Elden-Codex is a wiki/guide for the popular game called Elden Ring by FromSoftware. It is a field manual built for new players 
+               navigating the Lands Between. Designed to strip away the clutter of traditional wikis, it puts boss weaknesses, hidden armaments, 
+               and clear progression routes into a fast, distraction-free layout you can check mid-run without losing focus. 
+               Built for players who need quick answers without digging through endless walls of text.
             </p>
         </section>
-        <section>
-            <h2>The Map Of the Lands Between</h2>
-            <p>these are the lands Between the world where Elden Ring takes place. 
-                It shows the true scale of the game and the distinct areas a player can explore. 
-                Click to see to the comprehensive map guide with recommended levels and more information for each area.</p>
-            <img src="assets/high-quality-elden-ring-map-all-grace-sites-6509x6809-jpg-v0-q6m3ni3st4s81.jpg">
-            <a href="">view more</a>
+
+        <section id="map" class="panel map_card">
+            <div class="map_info">
+                <h2>The Map Of the Lands Between</h2>
+                <p>
+                    These are the Lands Between, the world where Elden Ring takes place. 
+                    It shows the true scale of the game and the distinct areas a player can explore. 
+                    Click to see the comprehensive map guide with recommended levels and progression information for each area.
+                </p>
+                <a href="map-guide.html" class="btn_more">View More</a>
+            </div>
+            <img src="assets/high-quality-elden-ring-map-all-grace-sites-6509x6809-jpg-v0-q6m3ni3st4s81.jpg" alt="Comprehensive Map of the Lands Between" class="map_image">
         </section>
-        <section>
+
+        <section id="bosses" class="panel showcase_card">
             <h2>The Boss Index</h2>
             <p>
-                Here is the roster of the boss. This contains every boss in the game whether mandatory or optional 
+                Here is the roster of the bosses. This contains key encounters across the Lands Between, whether mandatory or optional.
             </p>
-            <ul type="none">
-            <li><img src="assets/margit.jpg">Marget, The fell omen</li>
-            <li><img src="assets/godfrey.jpg">Godfrey, The first elden lord</li>
-            <li><img src="assets/astel.jpg">Astel, Naturalborn of the void</li>
+            <ul class="card_grid">
+                <li class="grid_item">
+                    <img src="assets/margit.jpg" alt="Margit, the Fell Omen">
+                    <span>Margit, The Fell Omen</span>
+                </li>
+                <li class="grid_item">
+                    <img src="assets/godfrey.jpg" alt="Godfrey, First Elden Lord">
+                    <span>Godfrey, The First Elden Lord</span>
+                </li>
+                <li class="grid_item">
+                    <img src="assets/astel.jpg" alt="Astel, Naturalborn of the Void">
+                    <span>Astel, Naturalborn of the Void</span>
+                </li>
             </ul>
-            <a href="">view more</a>
+            <a href="bosses.html" class="btn_more">View More</a>
         </section>
-        <section>
-            <h2>
-              The Armory  
-            </h2>
+
+        <section id="armory" class="panel showcase_card">
+            <h2>The Armory</h2>
             <p>
-                The complete list of weapons and armors, explaining their stats, lore, and how to get them 
+                The complete catalog of weapons and armors, explaining their scaling stats, lore, and acquisition routes.
             </p>
-            <li><img src="assets/dkcragblade.jpg">Dragonking's Cragblade</li>
-            <li><img src="assets/eleonoratwinblade.jpg">Eleonora's Twinblades</li>
-            <li><img src="assets/graftedblade.jpg">Grafted Blade Greatsword</li>
-            <a href="">view more</a>
+            <ul class="card_grid">
+                <li class="grid_item">
+                    <img src="assets/dkcragblade.jpg" alt="Dragonking's Cragblade">
+                    <span>Dragonking's Cragblade</span>
+                </li>
+                <li class="grid_item">
+                    <img src="assets/eleonoratwinblade.jpg" alt="Eleonora's Twinblades">
+                    <span>Eleonora's Twinblades</span>
+                </li>
+                <li class="grid_item">
+                    <img src="assets/graftedblade.jpg" alt="Grafted Blade Greatsword">
+                    <span>Grafted Blade Greatsword</span>
+                </li>
+            </ul>
+            <a href="armory.html" class="btn_more">View More</a>
         </section>
-        <section>
+
+        <section id="starter" class="panel starter_card">
             <h2>Basic Starter Guide</h2>
-            <p>A well put together build for new player to begin their journey. 
-                covers starting areas, beginner classes, routes and much more</p>
-            <img src="assets/eldenringuide.png">
-            <a href="">view more</a>
+            <p>
+                A well put-together walkthrough for new players to begin their journey. 
+                Covers starting keeps, beginner classes, early flask upgrades, and optimal early routes.
+            </p>
+            <img src="assets/eldenringuide.png" alt="Starter Guide Preview Banner" class="starter_image">
+            <a href="starter-guide.html" class="btn_more">View More</a>
         </section>
+
     </main>
+
+    <footer class="site_footer">
+        <div class="footer_content">
+            <div class="footer_brand">
+                <h3>Elden-Codex</h3>
+                <p>May the guidance of grace bring thee to lordship.</p>
+            </div>
+            <ul class="footer_links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="map-guide.html">Map Guide</a></li>
+                <li><a href="bosses.html">Boss Index</a></li>
+                <li><a href="armory.html">The Armory</a></li>
+                <li><a href="starter-guide.html">Starter Guide</a></li>
+            </ul>
+        </div>
+        <p class="footer_copy">&copy; EldenCodex. Non-commercial fan guide for Elden Ring by FromSoftware.</p>
+    </footer>
+
 </body>
 </html>

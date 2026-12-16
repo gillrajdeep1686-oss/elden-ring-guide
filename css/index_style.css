@@ -1,5 +1,5 @@
 /* ==========================================================
-   EldenCodex - Handcrafted Dark Fantasy Theme (css/index_style.css)
+   EldenCodex - Homepage Stylesheet (css/index_style.css)
    Colors:
      Void Navy:       #1F234F
      Royal Indigo:    #292F69
@@ -20,7 +20,7 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Custom Thematic Scrollbar */
+/* Custom Scrollbar */
 ::-webkit-scrollbar {
     width: 8px;
 }
@@ -42,12 +42,13 @@ body {
     line-height: 1.7;
     background-color: #1F234F;
 
-    /* Fixed stationary celestial background with gentle dimming */
+    /* Fixed dimmed celestial background */
     background-image: 
         linear-gradient(rgba(18, 20, 44, 0.75), rgba(28, 32, 72, 0.80)),
+        url('../assets/panel new .png'),
         url('../assets/panel_new.png'),
-        url('../panel_new.png'),
-        url('../assets/panel new .png');
+        url('../panel new .png'),
+        url('../panel_new.png');
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
@@ -56,7 +57,7 @@ body {
 
 /* --- Sticky Top Header & Nav --- */
 header, nav {
-    background: rgba(22, 25, 56, 0.82);
+    background: rgba(22, 25, 56, 0.85);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
 }
@@ -65,32 +66,32 @@ body > header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    grid-template-areas: 
-        "title logo"
-        "subtitle logo";
+    display: flex;
+    justify-content: space-between;
     align-items: center;
-    padding: 0.85rem 3rem 0.65rem 3rem;
+    padding: 0.6rem 3.5rem;
     border-bottom: 1px solid #F6C453;
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
 }
 
+.header_title_group,
+header > div:first-child {
+    display: flex;
+    flex-direction: column;
+}
+
 header h1 {
-    grid-area: title;
     font-family: 'Cinzel Decorative', 'Cinzel', serif;
-    font-size: 1.85rem;
+    font-size: 2.1rem;
     color: #F6C453;
     letter-spacing: 2px;
     line-height: 1.1;
-    text-shadow: 0 0 10px rgba(246, 196, 83, 0.5), 0 2px 4px rgba(0, 0, 0, 0.8);
+    text-shadow: 0 0 12px rgba(246, 196, 83, 0.5), 0 2px 4px rgba(0, 0, 0, 0.8);
 }
 
-/* "Rise. Tarnished" subtitle underneath header */
 header p {
-    grid-area: subtitle;
     font-family: 'Cinzel', serif;
-    font-size: 0.82rem;
+    font-size: 0.85rem;
     color: #C9C1B1;
     letter-spacing: 3px;
     text-transform: uppercase;
@@ -99,29 +100,28 @@ header p {
     text-shadow: 0 0 6px rgba(201, 193, 177, 0.3);
 }
 
-/* Far-Right Header Logo */
+/* Enlarged Golden Elden Ring Logo on Far Right */
 header .header_logo,
 header > img {
-    grid-area: logo;
-    height: 52px;
+    height: 82px;
     width: auto;
     object-fit: contain;
-    filter: drop-shadow(0 0 10px rgba(246, 196, 83, 0.55));
+    filter: drop-shadow(0 0 12px rgba(246, 196, 83, 0.6));
     transition: transform 0.3s ease, filter 0.3s ease;
     cursor: pointer;
 }
 
 header .header_logo:hover,
 header > img:hover {
-    transform: scale(1.08) rotate(2deg);
-    filter: drop-shadow(0 0 16px rgba(246, 196, 83, 0.85));
+    transform: scale(1.06) rotate(2deg);
+    filter: drop-shadow(0 0 18px rgba(246, 196, 83, 0.9));
 }
 
 body > nav {
     position: sticky;
-    top: 4.85rem;
+    top: 5.6rem;
     z-index: 999;
-    padding: 0.6rem 3rem;
+    padding: 0.6rem 3.5rem;
     border-bottom: 1px solid rgba(246, 196, 83, 0.4);
 }
 
@@ -136,7 +136,7 @@ nav ul li a {
     font-family: 'Cinzel', serif;
     color: #C9C1B1;
     text-decoration: none;
-    font-size: 0.9rem;
+    font-size: 0.92rem;
     letter-spacing: 1.8px;
     text-transform: uppercase;
     font-weight: 600;
@@ -155,14 +155,14 @@ nav ul li a:hover {
 /* --- Content Wrapper --- */
 main {
     max-width: 1200px;
-    margin: 2.5rem auto;
+    margin: 2.8rem auto;
     padding: 0 1.5rem;
     display: flex;
     flex-direction: column;
-    gap: 2.4rem;
+    gap: 2.5rem;
 }
 
-/* --- Crystal-Clear Glass Panels (Low Blur) --- */
+/* --- Transparent Glass Panels --- */
 section {
     background: rgba(31, 35, 79, 0.35);
     backdrop-filter: blur(2.5px);
@@ -179,7 +179,6 @@ section:hover {
     box-shadow: 0 10px 36px rgba(0, 0, 0, 0.65), 0 0 16px rgba(246, 196, 83, 0.22);
 }
 
-/* Words Shine & Royal Headings */
 section h2 {
     font-family: 'Cinzel', serif;
     font-size: 1.7rem;
@@ -198,8 +197,9 @@ section p {
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
 }
 
-/* --- Section 2: Side-by-Side Map Card with Edge Image --- */
-main > section:nth-of-type(2) {
+/* --- Side-by-Side Map Card --- */
+main > section:nth-of-type(2),
+.map_card {
     display: grid;
     grid-template-columns: 1.35fr minmax(280px, 340px);
     grid-template-areas: 
@@ -211,23 +211,27 @@ main > section:nth-of-type(2) {
     align-items: start;
 }
 
-main > section:nth-of-type(2) h2 {
+main > section:nth-of-type(2) h2,
+.map_card h2 {
     grid-area: heading;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.4rem;
 }
 
-main > section:nth-of-type(2) p {
+main > section:nth-of-type(2) p,
+.map_card p {
     grid-area: description;
     margin-bottom: 0.8rem;
 }
 
-main > section:nth-of-type(2) a[href] {
+main > section:nth-of-type(2) a[href],
+.map_card a[href] {
     grid-area: link;
     justify-self: start;
     margin-top: 0.2rem;
 }
 
-main > section:nth-of-type(2) > img {
+main > section:nth-of-type(2) > img,
+.map_card .map_image {
     grid-area: map;
     width: 100%;
     max-height: 250px;
@@ -239,99 +243,109 @@ main > section:nth-of-type(2) > img {
     justify-self: end;
 }
 
-/* --- Section 5: Starter Guide Layout --- */
-main > section:nth-of-type(5) > img {
+/* --- Starter Guide Banner Card --- */
+main > section:nth-of-type(5) > img,
+.starter_card img {
     display: block;
-    max-width: 100%;
-    height: auto;
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
     border-radius: 2px;
     border: 1px solid rgba(246, 196, 83, 0.5);
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
     margin: 0.8rem auto 1.2rem auto;
 }
 
-main > section:nth-of-type(5) a[href] {
-    margin-top: 0.5rem;
+/* ==========================================================
+   SIDE-BY-SIDE 3-CARD GRID (Boss Index & Armory)
+   ========================================================== */
+
+/* 1. If wrapped in <ul> or <ul type="none"> */
+.card_grid,
+section ul[type="none"],
+section ul {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 1.5rem !important;
+    margin: 1.5rem 0 !important;
+    list-style: none !important;
+    width: 100% !important;
 }
 
-/* --- 3-Card Layout for Boss Index & Armory --- */
-section ul[type="none"] {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.4rem;
-    margin: 1.4rem 0;
-}
-
-/* Armory Card Layout */
+/* 2. If Armory has direct <li> children inside <section> */
 section:has(> li) {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    justify-content: space-between !important;
 }
 
-section:has(> li) h2,
-section:has(> li) p {
-    width: 100%;
+section:has(> li) > h2,
+section:has(> li) > p {
+    flex: 0 0 100% !important;
+    width: 100% !important;
 }
 
 section:has(> li) > li {
-    flex: 1 1 calc(33.333% - 1rem);
-    max-width: calc(33.333% - 0.7rem);
-    margin-right: 1rem;
-    margin-bottom: 1.2rem;
+    flex: 1 1 calc(33.333% - 1.2rem) !important;
+    max-width: calc(33.333% - 0.7rem) !important;
+    margin-bottom: 1.2rem !important;
 }
 
-section:has(> li) > li:last-of-type {
-    margin-right: 0;
-}
-
-/* Common Card Item Styling */
+/* Common Side-by-Side Card Styling */
+.grid_item,
 section ul li,
 section > li {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    background: rgba(41, 47, 105, 0.48);
-    border: 1px solid rgba(246, 196, 83, 0.45);
-    border-radius: 3px;
-    padding: 1.1rem;
-    color: #F6C453;
-    font-family: 'Cinzel', serif;
-    font-size: 0.92rem;
-    letter-spacing: 1px;
-    text-shadow: 0 0 8px rgba(246, 196, 83, 0.35);
-    transition: all 0.3s ease;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    background: rgba(41, 47, 105, 0.48) !important;
+    border: 1px solid rgba(246, 196, 83, 0.45) !important;
+    border-radius: 3px !important;
+    padding: 1.1rem !important;
+    color: #F6C453 !important;
+    font-family: 'Cinzel', serif !important;
+    font-size: 0.92rem !important;
+    letter-spacing: 1px !important;
+    text-shadow: 0 0 8px rgba(246, 196, 83, 0.35) !important;
+    transition: all 0.3s ease !important;
 }
 
+.grid_item:hover,
 section ul li:hover,
 section > li:hover {
-    background: rgba(41, 47, 105, 0.75);
-    border-color: #F6C453;
-    transform: translateY(-4px);
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.55), 0 0 12px rgba(246, 196, 83, 0.25);
+    background: rgba(41, 47, 105, 0.75) !important;
+    border-color: #F6C453 !important;
+    transform: translateY(-4px) !important;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.55), 0 0 12px rgba(246, 196, 83, 0.25) !important;
 }
 
+.grid_item img,
 section ul li img,
 section > li img {
-    width: 100%;
-    height: 185px;
-    object-fit: cover;
-    border-radius: 2px;
-    margin-bottom: 0.8rem;
-    border: 1px solid rgba(201, 193, 177, 0.25);
-    transition: border-color 0.25s ease;
+    width: 100% !important;
+    height: 185px !important;
+    object-fit: cover !important;
+    border-radius: 2px !important;
+    margin-bottom: 0.8rem !important;
+    border: 1px solid rgba(201, 193, 177, 0.25) !important;
+    transition: border-color 0.25s ease !important;
 }
 
+.grid_item:hover img,
 section ul li:hover img,
 section > li:hover img {
-    border-color: #F6C453;
+    border-color: #F6C453 !important;
 }
 
-/* --- Uniform "View More" Buttons (All Cards) --- */
+/* --- Compact "View More" Buttons (Uniform Across All Cards) --- */
+.btn_more,
 section a[href] {
     display: inline-block !important;
     width: auto !important;
+    flex: 0 0 auto !important;
     font-family: 'Cinzel', serif;
     color: #F6C453;
     text-decoration: none;
@@ -348,34 +362,99 @@ section a[href] {
     align-self: flex-start;
 }
 
+.btn_more:hover,
 section a[href]:hover {
     background: #F6C453;
     color: #1F234F;
     box-shadow: 0 0 16px rgba(246, 196, 83, 0.55);
 }
 
+/* --- Footer --- */
+.site_footer {
+    background: rgba(18, 20, 44, 0.92);
+    border-top: 1px solid #F6C453;
+    padding: 2.5rem 2rem 1.5rem 2rem;
+    margin-top: 4rem;
+}
+
+.footer_content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(246, 196, 83, 0.25);
+}
+
+.footer_brand h3 {
+    font-family: 'Cinzel Decorative', 'Cinzel', serif;
+    color: #F6C453;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.25rem;
+}
+
+.footer_brand p {
+    font-size: 0.88rem;
+    color: #C9C1B1;
+    font-style: italic;
+    opacity: 0.85;
+}
+
+.footer_links {
+    list-style: none;
+    display: flex;
+    gap: 1.6rem;
+}
+
+.footer_links li a {
+    font-family: 'Cinzel', serif;
+    color: #C9C1B1;
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+}
+
+.footer_links li a:hover {
+    color: #F6C453;
+}
+
+.footer_copy {
+    max-width: 1200px;
+    margin: 1.2rem auto 0 auto;
+    text-align: center;
+    font-size: 0.8rem;
+    color: rgba(201, 193, 177, 0.6);
+}
+
 /* --- Responsive Adjustments --- */
 @media (max-width: 880px) {
     body > header {
-        padding: 0.85rem 1.5rem;
+        padding: 0.8rem 1.5rem;
     }
 
     body > nav {
-        top: 4.8rem;
+        top: 5.2rem;
         padding: 0.5rem 1.5rem;
     }
 
     header .header_logo,
     header > img {
-        height: 42px;
+        height: 60px;
     }
 
     nav ul {
         justify-content: center;
         gap: 1.2rem;
+        flex-wrap: wrap;
     }
 
-    main > section:nth-of-type(2) {
+    /* Stack Map Card on small screens */
+    main > section:nth-of-type(2),
+    .map_card {
         grid-template-columns: 1fr;
         grid-template-areas: 
             "heading"
@@ -385,25 +464,40 @@ section a[href]:hover {
         row-gap: 1rem;
     }
 
-    main > section:nth-of-type(2) > img {
+    main > section:nth-of-type(2) > img,
+    .map_card .map_image {
         max-height: 220px;
         width: 100%;
         margin: 0;
     }
 
+    /* Collapse to 1-column on mobile phones */
+    .card_grid,
     section ul[type="none"],
+    section ul,
     section:has(> li) {
-        display: flex;
-        flex-direction: column;
+        display: flex !important;
+        flex-direction: column !important;
     }
 
     section:has(> li) > li {
-        max-width: 100%;
-        margin-right: 0;
+        max-width: 100% !important;
     }
 
+    .grid_item img,
     section ul li img,
     section > li img {
-        height: 210px;
+        height: 210px !important;
+    }
+
+    .footer_content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .footer_links {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 }
