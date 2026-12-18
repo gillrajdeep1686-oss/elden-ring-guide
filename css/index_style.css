@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cinzel+Decorative:wght@700&family=Marcellus&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cinzel+Decorative:wght@700&family=Marcellus&display=swap");
 
 * {
     margin: 0;
@@ -14,10 +14,10 @@ html {
     width: 8px;
 }
 ::-webkit-scrollbar-track {
-    background: #171A3B;
+    background: #17082B;
 }
 ::-webkit-scrollbar-thumb {
-    background: #292F69;
+    background: #1F234F;
     border: 1px solid #F6C453;
 }
 ::-webkit-scrollbar-thumb:hover {
@@ -25,17 +25,17 @@ html {
 }
 
 body {
-    font-family: 'Marcellus', serif;
+    font-family: "Marcellus", serif;
     color: #C9C1B1;
     min-height: 100vh;
     line-height: 1.7;
-    background-color: #171A3B;
+    background-color: #17082B;
     background-image: 
-        linear-gradient(rgba(23, 26, 59, 0.75), rgba(23, 26, 59, 0.82)),
-        url('../assets/panel new .png'),
-        url('../assets/panel_new.png'),
-        url('../panel new .png'),
-        url('../panel_new.png');
+        linear-gradient(rgba(23, 8, 43, 0.75), rgba(31, 35, 79, 0.82)),
+        url("../assets/panel%20new%20.png"),
+        url("../assets/panel_new.png"),
+        url("../panel%20new%20.png"),
+        url("../panel_new.png");
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
@@ -43,7 +43,7 @@ body {
 }
 
 header, nav {
-    background: rgba(23, 26, 59, 0.88);
+    background: rgba(23, 8, 43, 0.90);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
 }
@@ -67,7 +67,7 @@ header > div:first-child {
 }
 
 header h1 {
-    font-family: 'Cinzel Decorative', 'Cinzel', serif;
+    font-family: "Cinzel Decorative", "Cinzel", serif;
     font-size: 2.1rem;
     color: #F6C453;
     letter-spacing: 2px;
@@ -76,7 +76,7 @@ header h1 {
 }
 
 header p {
-    font-family: 'Cinzel', serif;
+    font-family: "Cinzel", serif;
     font-size: 0.85rem;
     color: #C9C1B1;
     letter-spacing: 3px;
@@ -118,7 +118,7 @@ nav ul {
 }
 
 nav ul li a {
-    font-family: 'Cinzel', serif;
+    font-family: "Cinzel", serif;
     color: #C9C1B1;
     text-decoration: none;
     font-size: 0.92rem;
@@ -147,7 +147,7 @@ main {
 }
 
 section {
-    background: rgba(23, 26, 59, 0.45);
+    background: rgba(31, 35, 79, 0.45);
     backdrop-filter: blur(2.5px);
     -webkit-backdrop-filter: blur(2.5px);
     border: 1px solid #F6C453;
@@ -163,7 +163,7 @@ section:hover {
 }
 
 section h2 {
-    font-family: 'Cinzel', serif;
+    font-family: "Cinzel", serif;
     font-size: 1.7rem;
     color: #F6C453;
     letter-spacing: 2px;
@@ -261,12 +261,12 @@ section > li {
     flex-direction: column !important;
     align-items: center !important;
     text-align: center !important;
-    background: rgba(41, 47, 105, 0.48) !important;
+    background: rgba(31, 35, 79, 0.55) !important;
     border: 1px solid rgba(246, 196, 83, 0.45) !important;
     border-radius: 3px !important;
     padding: 1.1rem !important;
     color: #F6C453 !important;
-    font-family: 'Cinzel', serif !important;
+    font-family: "Cinzel", serif !important;
     font-size: 0.92rem !important;
     letter-spacing: 1px !important;
     text-shadow: 0 0 8px rgba(246, 196, 83, 0.35) !important;
@@ -276,7 +276,7 @@ section > li {
 .grid_item:hover,
 section ul li:hover,
 section > li:hover {
-    background: rgba(41, 47, 105, 0.75) !important;
+    background: rgba(31, 35, 79, 0.82) !important;
     border-color: #F6C453 !important;
     transform: translateY(-4px) !important;
     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.55), 0 0 12px rgba(246, 196, 83, 0.25) !important;
@@ -305,7 +305,7 @@ section a[href] {
     display: inline-block !important;
     width: auto !important;
     flex: 0 0 auto !important;
-    font-family: 'Cinzel', serif;
+    font-family: "Cinzel", serif;
     color: #F6C453;
     text-decoration: none;
     text-transform: uppercase;
@@ -324,12 +324,12 @@ section a[href] {
 .btn_more:hover,
 section a[href]:hover {
     background: #F6C453;
-    color: #171A3B;
+    color: #17082B;
     box-shadow: 0 0 16px rgba(246, 196, 83, 0.55);
 }
 
 .site_footer {
-    background: #171A3B;
+    background: #17082B;
     border-top: 1px solid #F6C453;
     box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.7);
     padding: 3rem 2rem 2rem 2rem;
@@ -346,7 +346,7 @@ section a[href]:hover {
 }
 
 .footer_brand h3 {
-    font-family: 'Cinzel Decorative', 'Cinzel', serif;
+    font-family: "Cinzel Decorative", "Cinzel", serif;
     color: #F6C453;
     font-size: 1.4rem;
     letter-spacing: 2px;
@@ -368,7 +368,7 @@ section a[href]:hover {
 }
 
 .footer_links li a {
-    font-family: 'Cinzel', serif;
+    font-family: "Cinzel", serif;
     color: #F6C453;
     text-decoration: none;
     font-size: 0.88rem;
