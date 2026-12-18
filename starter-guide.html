@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EldenCodex - Basic Starter Guide</title>
+    <link rel="icon" type="image/png" href="assets/logo-gold.png">
+    <link rel="stylesheet" href="css/starter_style.css?v=1">
+</head>
+<body>
+
+    <header>
+        <h1>Elden-Codex</h1>
+        <p>Rise. Tarnished</p>
+        <img src="assets/logo-gold.png" alt="Elden-Codex Logo" class="header_logo">
+    </header>
+
+    <nav>
+        <ul type="none">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="map-guide.html">Map Guide</a></li>
+            <li><a href="bosses.html">Boss Index</a></li>
+            <li><a href="armory.html">The Armory</a></li>
+            <li><a href="starter-guide.html">Starter Guide</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="starter-intro">
+            <h2>Limgrave to Stormveil &mdash; Beginner Field Manual</h2>
+            <p>
+                Stepping foot into the Lands Between can be disorienting. Unlike traditional linear action RPGs, Elden Ring does not restrict your path. 
+                This manual walks you through your first ten hours: which encounters to avoid initially, where to acquire your horse, which early items and merchants matter, 
+                how starting classes work, crucial combat mechanics like Guard Counters, and which traps will instantly send you into high-level danger zones.
+            </p>
+            <figure>
+                <img src="assets/eldenringuide.png" alt="Tarnished resting with Melina at a Site of Grace">
+            </figure>
+        </section>
+
+        <section id="first-steps">
+            <h2>1. The First Step &amp; The Tree Sentinel Warning</h2>
+            <p>
+                When you emerge from the Stranded Graveyard into the open sunlight of Limgrave, activate the Site of Grace right in front of you: The First Step. 
+                Directly ahead of you patrols a massive golden equestrian warrior: the Tree Sentinel.
+            </p>
+            <p>
+                <strong>Do not fight him immediately.</strong> While you are permitted to challenge him, he is tuned for character Level 25+ with upgraded weapons and can kill a newly awakened Tarnished in a single sweep of his halberd. 
+                Instead, sneak crouched through the shrubbery to your left or steer wide around his patrol route. Proceed north toward the ruined archway of the Church of Elleh.
+            </p>
+            <figure>
+                <img src="assets/Tree_Sentinel.jpg" alt="The Tree Sentinel patrolling the highway outside First Step">
+            </figure>
+        </section>
+
+        <section id="church-and-kale">
+            <h2>2. Church of Elleh &amp; Merchant Kalé</h2>
+            <p>
+                Inside the Church of Elleh sits Merchant Kalé, a nomadic merchant clad in red robes next to a dying campfire. 
+                Speak with him to unlock trading. The items he sells are vital for survival:
+            </p>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Essential Purchase</th>
+                        <th>Cost (Runes)</th>
+                        <th>Why It Is Crucial</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Crafting Kit</td>
+                        <td>300</td>
+                        <td>Permanently unlocks item crafting from your pause menu, allowing you to create bone darts, fire pots, and cured meats anywhere.</td>
+                    </tr>
+                    <tr>
+                        <td>Torch</td>
+                        <td>200</td>
+                        <td>Crucial for navigating pitch-black coastal caverns and catacombs where you cannot lock onto enemies without light.</td>
+                    </tr>
+                    <tr>
+                        <td>Telescope</td>
+                        <td>500</td>
+                        <td>Allows deep zooming across cliffs to scout out ambushes, enemy encampment numbers, and patrolling giants before engaging.</td>
+                    </tr>
+                    <tr>
+                        <td>Cracked Pots (x3)</td>
+                        <td>300 each</td>
+                        <td>Reusable containers needed to craft explosive Fire Pots, giving early melee builds reliable ranged elemental burst damage.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                Return to the Church of Elleh at night after receiving your horse from Melina to meet Witch Renna (Ranni), who will hand you the Spirit Calling Bell and Lone Wolf Ashes for free.
+            </p>
+            <figure>
+                <img src="assets/merchant_kale.jpg" alt="Merchant Kalé resting at the Church of Elleh">
+            </figure>
+        </section>
+
+        <section id="gatefront-and-torrent">
+            <h2>3. Gatefront Ruins, Torrent &amp; The Whetstone Knife</h2>
+            <p>
+                Continue north past the woods along the main stone path toward the colossal castle gates. You will find the Gatefront Ruins encampment and two Sites of Grace: Agheel Lake North and Gatefront.
+            </p>
+            <p>
+                Resting at either of these two graces triggers a cutscene with Melina. Accept her accord to receive the Spectral Steed Whistle, which summons your horned mount, Torrent, and permanently unlocks the ability to level up your attributes using accumulated Runes.
+            </p>
+            <p>
+                Before charging through the gate, carefully clear the soldier encampment using stealth. Inspect the stone obelisk in the center of the camp to loot the Limgrave, West Map Fragment. 
+                Then, descend the stone stairs in the southeast corner of the ruins into an underground cellar to collect the Whetstone Knife and the Ash of War: Storm Stomp, allowing you to freely swap weapon skills at any Site of Grace.
+            </p>
+            <figure>
+                <img src="assets/torrent.jpg" alt="The Tarnished riding Torrent across the cliffs of Limgrave">
+            </figure>
+        </section>
+
+        <section id="combat-mechanics">
+            <h2>4. Essential Combat Mechanics &amp; Stat Priorities</h2>
+            <p>
+                Combat in Elden Ring rewards patience, spacing, and posture management over reckless button mashing. Understanding these three pillars will instantly elevate your survivability:
+            </p>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Core Mechanic</th>
+                        <th>Execution</th>
+                        <th>Tactical Advantage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Guard Counter</td>
+                        <td>Block an attack with a shield, then press Heavy Attack immediately after impact.</td>
+                        <td>Produces an instant, high-poise retaliatory strike that staggers regular soldiers in one hit and opens up critical ripostes.</td>
+                    </tr>
+                    <tr>
+                        <td>Jump Attacks</td>
+                        <td>Sprint, jump, and press Heavy Attack mid-air.</td>
+                        <td>Grants lower-body invulnerability frames against ground shockwaves and inflicts massive stance damage to bosses and armored foes.</td>
+                    </tr>
+                    <tr>
+                        <td>Vigor Priority</td>
+                        <td>Level Vigor to 30 before investing in offensive damage stats.</td>
+                        <td>Early damage scaling comes almost entirely from weapon smithing upgrades, not character stats. A high health bar prevents one-shot deaths.</td>
+                    </tr>
+                    <tr>
+                        <td>Equipment Load</td>
+                        <td>Keep total equipped weight below 70.0% of your maximum capacity.</td>
+                        <td>Prevents the sluggish "fat roll", granting full invulnerability frames and faster stamina regeneration when rolling.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <figure>
+                <img src="assets/limgrave_location_map_elden_ring_wiki_guide_600px.jpg" alt="Limgrave progression map and early points of interest">
+            </figure>
+        </section>
+
+        <section id="starting-classes">
+            <h2>5. Starting Class Breakdown</h2>
+            <p>
+                Every starting class can eventually wield any spell or weapon in the game by investing points into relevant attributes. 
+                However, your choice dictates your early playstyle, starting equipment, and stat efficiency.
+            </p>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Starting Class</th>
+                        <th>Primary Stats</th>
+                        <th>Starting Weapons &amp; Armor</th>
+                        <th>Ideal Playstyle / Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Vagabond</td>
+                        <td>Vigor, Strength, Dexterity</td>
+                        <td>Longsword, Halberd, 100% Physical Heater Shield</td>
+                        <td>Best beginner tank. Unmatched early durability with a 100% damage negation shield. Unequip the halberd immediately to avoid heavy fat-rolling.</td>
+                    </tr>
+                    <tr>
+                        <td>Samurai</td>
+                        <td>Dexterity, Endurance, Vigor</td>
+                        <td>Uchigatana, Longbow, Fire Arrows, Land of Reeds Armor</td>
+                        <td>Most complete offensive start. The Uchigatana procs innate bleed, and the longbow eliminates threats from safe range.</td>
+                    </tr>
+                    <tr>
+                        <td>Astrologer</td>
+                        <td>Intelligence, Mind</td>
+                        <td>Glintstone Staff, Shortsword, Glintstone Pebble, Arc</td>
+                        <td>Pure sorcerer. Fires fast magic projectiles to eliminate bosses and field threats safely from distance. Low health pool.</td>
+                    </tr>
+                    <tr>
+                        <td>Hero</td>
+                        <td>Strength, Vigor</td>
+                        <td>Battle Axe, Large Leather Shield, Champion Set</td>
+                        <td>Heavy barbarian. Highest baseline Strength for wielding greataxes, colossals, and heavy poise-breaking weapons.</td>
+                    </tr>
+                    <tr>
+                        <td>Prophet</td>
+                        <td>Faith, Mind</td>
+                        <td>Finger Seal, Short Spear, Catch Flame, Heal</td>
+                        <td>Faith caster. Catch Flame melts early bosses in melee range, and Heal conserves healing flasks when exploring.</td>
+                    </tr>
+                    <tr>
+                        <td>Confessor</td>
+                        <td>Faith, Strength, Dexterity</td>
+                        <td>Broadsword, Blue Crest Heater Shield, Urgent Heal, Assassin's Approach</td>
+                        <td>Paladin hybrid. Combines a 100% physical defense shield, stealth buffs, and faith incantations. Balanced and forgiving.</td>
+                    </tr>
+                    <tr>
+                        <td>Warrior</td>
+                        <td>Dexterity, Endurance</td>
+                        <td>Dual Scimitars, Riveted Wooden Shield</td>
+                        <td>Fast dual-wielding fighter. High attack speed and combo potential, but requires constant dodges due to low armor.</td>
+                    </tr>
+                    <tr>
+                        <td>Bandit</td>
+                        <td>Arcane, Dexterity</td>
+                        <td>Great Knife, Buckler Shield, Shortbow</td>
+                        <td>Critical specialist. The Buckler boasts the largest parry window in the game, and the knife inflicts fast bleed buildup.</td>
+                    </tr>
+                    <tr>
+                        <td>Prisoner</td>
+                        <td>Dexterity, Intelligence</td>
+                        <td>Estoc, Glintstone Staff, Magic Glintblade</td>
+                        <td>Spellblade hybrid. Magic Glintblade delays its launch, allowing you to time spell hits simultaneously with rapier lunges.</td>
+                    </tr>
+                    <tr>
+                        <td>Wretch</td>
+                        <td>All Stats at 10 (Level 1)</td>
+                        <td>Club</td>
+                        <td>Blank canvas. Starts naked with equal baseline stats, ideal for min-maxing custom hybrid builds or veteran challenge runs.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="traps-and-secrets">
+            <h2>6. Critical Traps &amp; Hidden Secrets</h2>
+            <p>
+                Limgrave contains several mechanics and deceptive traps designed to catch unsuspecting adventurers off guard:
+            </p>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Trap / Secret Encounter</th>
+                        <th>Location</th>
+                        <th>Hazard Description &amp; Survival Countermeasure</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Transporter Smoke Chest</td>
+                        <td>Dragon-Burnt Ruins (Underground Cellar)</td>
+                        <td>Opening the treasure chest unleashes pink teleportation mist that teleports you to the Sellia Crystal Tunnel in Caelid. If caught, immediately sprint downhill out of the shack and run outside into the swamp to find a grace, as fast travel is locked until you rest.</td>
+                    </tr>
+                    <tr>
+                        <td>Flying Dragon Agheel Ambush</td>
+                        <td>Lake Agheel Center</td>
+                        <td>Walking past the group of wandering nobles praying around a campfire triggers a sudden aerial divebomb by a colossal dragon. Fight him mounted on Torrent, targeting his wings and ankles.</td>
+                    </tr>
+                    <tr>
+                        <td>Bloody Finger Nerijus Invasion</td>
+                        <td>Murkwater River Ravine</td>
+                        <td>Wading north up the ravine triggers an NPC invasion by a bleed dagger specialist. Focus on defensive spacing and dodging backward for roughly 45 seconds until Bloody Finger Hunter Yura is summoned to assist you.</td>
+                    </tr>
+                    <tr>
+                        <td>Patches' Merciful Surrender</td>
+                        <td>Murkwater Cave</td>
+                        <td>Pillaging the chest at the end of the cave triggers a boss fight with Patches. Do not kill him when he surrenders at 25% HP; sparing him unlocks his shop where you can buy Margit's Shackle.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <figure>
+                <img src="assets/agheel.jpg" alt="Flying Dragon Agheel breathing fire across the shallow marshes of Lake Agheel">
+            </figure>
+        </section>
+
+        <section id="caves-and-progression">
+            <h2>7. Flask Upgrades, Physick &amp; The Route to Stormveil</h2>
+            <p>
+                Do not attempt to challenge Stormveil Castle or Margit, the Fell Omen until your character is Level 25+ and your primary weapon has been upgraded to at least +3. 
+                Follow this optimal progression path:
+            </p>
+            <ol>
+                <li><strong>Third Church of Marika (Flask of Wondrous Physick):</strong> Travel east into Mistwood to loot this sacred church. Inside rests your first Sacred Tear and the Flask of Wondrous Physick, providing custom single-use buffs per rest.</li>
+                <li><strong>Limgrave Tunnels:</strong> Located at the northernmost point of Lake Agheel. Mine shafts filled with miner enemies; clear it to collect Smithing Stones [1] to temper your weapon.</li>
+                <li><strong>Weeping Peninsula Loop:</strong> Ride south across the Bridge of Sacrifice. Clear the region's three churches to claim three Sacred Tears, significantly boosting flask heal potency.</li>
+                <li><strong>Stormhill Approach &amp; Roderika:</strong> Head north past Gatefront into Stormhill. Enter the Stormhill Shack on the right to speak with Roderika, who gives you the Spirit Jellyfish Ashes and later unlocks Spirit Ash upgrading at the Roundtable Hold.</li>
+                <li><strong>Stormveil Castle Threshold:</strong> Ascend the cliff highway into the tunnel leading to Stormveil, where Margit awaits. Summon Sorcerer Rogier via the gold sign on the right and activate Margit's Shackle to pin him down.</li>
+            </ol>
+            <figure>
+                <img src="assets/margit.jpg" alt="Margit the Fell Omen guarding the entrance bridge of Stormveil Castle">
+            </figure>
+        </section>
+
+    </main>
+
+    <footer class="site_footer">
+        <div class="footer_content">
+            <div class="footer_brand">
+                <h3>Elden-Codex</h3>
+                <p>May the guidance of grace bring thee to lordship.</p>
+            </div>
+            <ul class="footer_links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="map-guide.html">Map Guide</a></li>
+                <li><a href="bosses.html">Boss Index</a></li>
+                <li><a href="armory.html">The Armory</a></li>
+                <li><a href="starter-guide.html">Starter Guide</a></li>
+            </ul>
+        </div>
+        <div class="footer_divider"></div>
+        <p class="footer_copy">&copy; EldenCodex. Non-commercial fan guide for Elden Ring by FromSoftware.</p>
+    </footer>
+
+</body>
+</html>
