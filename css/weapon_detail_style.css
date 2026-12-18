@@ -50,7 +50,7 @@ body {
 }
 
 header, nav {
-    background: rgba(23, 8, 43, 0.90);
+    background: rgba(23, 8, 43, 0.92);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
 }
@@ -218,7 +218,7 @@ figure img {
     max-width: 480px;
     height: 280px;
     object-fit: contain;
-    background: rgba(23, 8, 43, 0.5);
+    background: rgba(23, 8, 43, 0.6);
     border: 1px solid #F6C453;
     border-radius: 3px;
     padding: 1rem;
@@ -303,6 +303,83 @@ tbody tr:hover {
     background: rgba(31, 35, 79, 0.4);
 }
 
+.site_footer {
+    background: #17082B;
+    border-top: 1px solid #F6C453;
+    box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.7);
+    padding: 3rem 2rem 2rem 2rem;
+    margin-top: 4.5rem;
+}
+
+.footer_content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1.8rem;
+}
+
+.footer_brand h3 {
+    font-family: "Cinzel Decorative", "Cinzel", serif;
+    color: #F6C453;
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.35rem;
+    text-shadow: 0 0 10px rgba(246, 196, 83, 0.4);
+}
+
+.footer_brand p {
+    font-size: 0.88rem;
+    color: #C9C1B1;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.footer_links {
+    list-style: none;
+    display: flex;
+    gap: 1.8rem;
+}
+
+.footer_links li a {
+    font-family: "Cinzel", serif;
+    color: #F6C453;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid transparent;
+    text-shadow: 0 0 8px rgba(246, 196, 83, 0.4);
+    transition: all 0.25s ease;
+}
+
+.footer_links li a:hover {
+    color: #FFF0BA;
+    border-bottom: 1px solid #F6C453;
+    text-shadow: 0 0 14px rgba(246, 196, 83, 0.85);
+    transform: translateY(-2px);
+}
+
+.footer_divider {
+    max-width: 1200px;
+    height: 1px;
+    margin: 0 auto 1.5rem auto;
+    background: linear-gradient(90deg, transparent 0%, rgba(246, 196, 83, 0.6) 50%, transparent 100%);
+}
+
+.footer_copy {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 0.82rem;
+    color: #C9C1B1;
+    opacity: 0.75;
+    letter-spacing: 0.5px;
+}
+
 @media (max-width: 800px) {
     body > header {
         padding: 0.4rem 1.5rem;
@@ -310,6 +387,11 @@ tbody tr:hover {
 
     body > nav {
         padding: 0.4rem 1.5rem;
+    }
+
+    header .header_logo,
+    header > img {
+        height: 34px;
     }
 
     nav ul {
@@ -330,5 +412,16 @@ tbody tr:hover {
         display: block;
         overflow-x: auto;
         white-space: nowrap;
+    }
+
+    .footer_content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .footer_links {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 }
